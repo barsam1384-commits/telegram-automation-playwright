@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
+
+telegram_session/
+
+playwright-report/
+test-results/
+
+.vscode/
+
+*.log
